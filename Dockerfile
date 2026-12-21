@@ -1,4 +1,4 @@
-FROM semaphoreui/runner:v2.20.24
+FROM semaphoreui/runner:v2.20.26
 
 USER root
 RUN apk add --no-cache -U docker docker-compose
